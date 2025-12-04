@@ -1,0 +1,23 @@
+{
+  "name": "bun-example-compile",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "bun run dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "bun run build"
+  },
+  "keywords": [],
+  "author": "wbrous",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
